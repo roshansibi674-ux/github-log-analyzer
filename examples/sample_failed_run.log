@@ -1,0 +1,8 @@
+2026-12-09T10:00:01.1000000Z ##[group]Run actions/checkout@v4
+2026-12-09T10:00:02.2500000Z Syncing repository: acme/payments-api
+2026-12-09T10:00:04.5000000Z ##[endgroup]
+2026-12-09T10:00:05.0000000Z ##[group]Run pytest
+2026-12-09T10:00:06.1000000Z test_error_handling_graceful PASSED
+2026-12-09T10:00:18.2000000Z ModuleNotFoundError: No module named 'pydantic'
+2026-12-09T10:00:18.3500000Z ##[error]Process completed with exit code 137.
+2026-12-09T10:00:18.4000000Z ##[endgroup]

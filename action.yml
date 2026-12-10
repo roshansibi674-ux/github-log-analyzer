@@ -1,0 +1,16 @@
+name: "GitHub Log Analyzer"
+description: "Diagnose failed workflow runs deterministically and write a clean root-cause summary to $GITHUB_STEP_SUMMARY."
+author: "roshansibi674-ux"
+branding:
+  icon: "activity"
+  color: "orange"
+inputs:
+  github_token:
+    description: "GitHub token used to fetch logs and compare against the last green run."
+    required: false
+    default: "${{ github.token }}"
+runs:
+  using: "docker"
+  image: "Dockerfile"
+  env:
+    GITHUB_TOKEN: ${{ inputs.github_token }}

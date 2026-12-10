@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+docs/*.pdf
+.DS_Store
+.env
+.venv/
+venv/
